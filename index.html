@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IBTIDENT® — Accueil</title>
+  <meta name="description" content="IBTIDENT® — Maintenance technique et traçabilité des prothèses dentaires hors bouche." />
+  <style>
+    :root { --b:#0b3a6e; --bg:#f3f6fb; --t:#0f172a; --m:#64748b; --bd:#dbe3f0; }
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--t);background:var(--bg)}
+    .wrap{max-width:980px;margin:0 auto;padding:22px}
+    .nav{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:14px}
+    .nav a{color:var(--b);text-decoration:none;font-weight:800}
+    .card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 10px 25px rgba(15,23,42,.08)}
+    h1{margin:0 0 8px;font-size:28px}
+    p{margin:8px 0;color:var(--m);line-height:1.55}
+    .btn{display:inline-block;border:0;background:var(--b);color:#fff;padding:12px 16px;border-radius:12px;font-weight:900;font-size:16px;text-decoration:none}
+    .btn2{display:inline-block;border:1px solid #c7d6ee;background:#fff;color:var(--b);padding:12px 16px;border-radius:12px;font-weight:900;font-size:16px;text-decoration:none}
+    .grid{display:grid;gap:14px;grid-template-columns:1fr}
+    @media(min-width:900px){.grid{grid-template-columns:1.1fr .9fr}}
+    .box{border:1px solid var(--bd);border-radius:16px;padding:14px;background:#fff}
+    .small{font-size:12.5px;color:var(--m);line-height:1.5}
+    footer{margin-top:14px;color:var(--m);font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div style="display:flex;gap:12px;align-items:center">
+        <div style="font-weight:1000;color:var(--b);font-size:18px">IBTIDENT®</div>
+        <span class="small">Prévention • Maintenance technique • Traçabilité</span>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center">
+        <a href="souscription.html">Souscrire</a>
+        <a href="cgv.html">CGV</a>
+        <a href="contrat.html">Contrat</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="grid">
+        <div>
+          <h1>Maintenance technique des prothèses dentaires <span style="color:var(--b)">hors bouche</span></h1>
+          <p>
+            IBTIDENT® propose un parcours simple de maintenance technique : nettoyage, détartrage de la prothèse, polissage,
+            désinfection, et traçabilité des interventions.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+            <a class="btn" href="souscription.html">Souscrire au contrat</a>
+            <a class="btn2" href="ibticheck.html">Découvrir IBTI’CHECK®</a>
+          </div>
+          <p class="small" style="margin-top:10px">
+            Important : IBTIDENT® intervient uniquement sur le dispositif (prothèse) hors bouche. Aucun diagnostic médical n’est réalisé.
+          </p>
+        </div>
+        <div class="box">
+          <strong>Contact</strong>
+          <div class="small" style="margin-top:8px">
+            Email : <strong>ibtident@gmail.com</strong><br/>
+            WhatsApp / Tél : <strong>07 66 54 37 09</strong><br/>
+            Ville : <strong>Romilly-sur-Seine</strong>
+          </div>
+          <div style="margin-top:12px" class="small">
+            Pour les réparations (fissure, dent cassée, rebasage), une prescription d’un chirurgien-dentiste peut être nécessaire selon le cas.
+          </div>
+        </div>
+      </div>
+      <footer>
+        © IBTIDENT® — Page pack “Souscription” (statique + Stripe via backend). 
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
